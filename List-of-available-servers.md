@@ -13,5 +13,3 @@ This page lists all available servers with their connection details, supported e
 | [`ferrum.foundry-tech.ru`](http://ferrum.w10.site/)      |  `42439` / `42440`       | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html)               | May not be available in Ukraine       |
 
 </div>
-
----
