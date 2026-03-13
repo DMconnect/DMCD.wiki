@@ -10,7 +10,6 @@ This page lists all available DMconnect servers with their connection details, s
 | `saratov.ddns.net` | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html) | May not be available in Ukraine |
 | [`linux.hs.vc`](http://linux.hs.vc) | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html) | May not be available in Ukraine |
 | [`dmc.30x.ru`](http://dmc.30x.ru) | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html) | May not be available in Ukraine |
-| [`ferrum.foundry-tech.ru`](http://ferrum.w10.site/) | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html) | May not be available in Ukraine |
 
 </div>
 
