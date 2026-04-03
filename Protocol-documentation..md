@@ -21,6 +21,9 @@ It is recommended to send a keep-alive packet every 5 seconds.
    - **[Incorrect username or password.](#incorrect-username-or-password)**
    - **[Successful login.](#successful-login)**
 - **[/register.](#register)**
+   - **[Incorrect packet structure.](#invalid-packet-structure)**
+   - **[The username is already taken.](#the-username-is-already-taken)**
+   - **[Successful register.](#successful-register)**
 
 ### Welcome message.
 For each new connection, the server immediately sends a packet:
@@ -75,3 +78,71 @@ Login successful.                     <---- line break.
 Available servers: general            <---- line break.
 Select a server using /join_server <server_name>.
 ```
+
+### /register.
+
+The **/register** package has the following structure:
+
+```
+/register NAME PASSWORD
+```
+
+**1.** If this structure is not respected, the server will respond with the following packet:
+
+```
+Usage: /register <username> <password>
+```
+
+And then it will send the greeting message again. So, the data exchange in this case looks like this:
+
+```
+Enter command (/login /register):
+> /register                              <---- user message.
+Usage: /reigster <username> <password>
+Enter command (/login /register):
+```
+
+**2.** If the username you are trying to register is already taken, the server will send this packet:
+
+```
+Username already taken. Try another.
+```
+
+And then it will send the greeting message again. So, the data exchange in this case looks like this:
+
+```
+Enter command (/login /register):
+> /register TAKEN_USERNAME PASSWORD     <---- user message.
+Usage: /reigster <username> <password>
+Enter command (/login /register):
+```
+
+**3.** If the account was successfully registered, the following will happen:
+
+```
+Registration successful. Please log in.
+Enter command (/login /register):
+```
+
+## Exchange of private messages.
+- **[Sending.](#sending)**
+   - **[Incorrect packet structure.](#invalid-packet-structure)**
+   - **[The user is not registered.](#the-user-is-not-registered)**
+   - **[The user is offline.](#the-user-is-offline)**
+   - **[Successful message sending.](#successful-message-sending)**
+- **[Receiving.](#receiving)**
+
+### Sending.
+
+To send a private message to a user within your server, you must follow the following structure:
+
+```
+/pm USER MESSAGE
+```
+
+If you want to send a private message to a user on another server, you must follow this structure:
+
+```
+/pm USER@SERVER MESSAGE
+```
+
