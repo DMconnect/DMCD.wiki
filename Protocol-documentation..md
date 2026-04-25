@@ -146,3 +146,51 @@ If you want to send a private message to a user on another server, you must foll
 /pm USER@SERVER MESSAGE
 ```
 
+**1.** If this structure is not respected, the server will respond with the following packet:
+
+```
+Usage: /pm <username> <message>
+```
+
+**2.** If the user you want to send a message to is not registered:
+
+```
+User does not exist.
+```
+
+**3.** If the user you want to send a message to is offline or their server is unavailable:
+
+```
+Failed to send private message to USER.
+```
+
+Or, if you sent the message via the `/pm USER@SERVER MESSAGE` command:
+
+```
+Failed to send private message to USER@SERVER.
+```
+
+**4.** If the message was sent successfully, the following will happen:
+
+```
+Private message sent to USER.
+```
+
+Or, if you sent the message via the `/pm USER@SERVER MESSAGE` command:
+
+```
+Private message sent to USER@SERVER.
+```
+### Receiving.
+
+If someone sends you a private message, you will receive the following packet:
+
+```
+(Private) USER: MESSAGE
+```
+
+If the sender sent you a message from another server, the packet would look like this:
+
+```
+(Private) USER@SERVER: MESSAGE
+```
