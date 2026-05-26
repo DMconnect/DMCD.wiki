@@ -12,7 +12,7 @@ Each technical packet (command message) **always** begins with the character `/`
 
 The keep-alive packet is a single-byte **2F** packet. After each keep-alive, the server responds with a `*Ping*` packet (**2A 50 69 6E 67 2A** in byte form).
 
-It is recommended to send a keep-alive packet every 5 seconds.
+It is recommended to send a keep-alive packet every **30** seconds.
 
 ## Welcome message from the server and the authorization/registration process.
 - **[Welcome message.](#welcome-message)**
