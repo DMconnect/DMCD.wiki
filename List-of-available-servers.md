@@ -10,7 +10,7 @@ This page lists all available DMconnect servers with their connection details, s
 | `spburg.ddns.net` | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html), [**DXP-0004**](https://dmconnect.github.io/dxp-0004.html) | May not be available in Ukraine |
 | [`me.1337.cx`](http://me.1337.cx) | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html), [**DXP-0004**](https://dmconnect.github.io/dxp-0004.html) | May not be available in Ukraine |
 | [`dmc.30x.ru`](http://dmc.30x.ru) | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html), [**DXP-0004**](https://dmconnect.github.io/dxp-0004.html) | May not be available in Ukraine |
-
+| `150.241.64.73` | `42439` / `42440` | [**DXP-0001**](https://dmconnect.github.io/dxp-0001.html), [**DXP-0002**](https://dmconnect.github.io/dxp-0002.html), [**DXP-0003**](https://dmconnect.github.io/dxp-0003.html), [**DXP-0004**](https://dmconnect.github.io/dxp-0004.html) | Works everywhere |
 </div>
 
 ---
