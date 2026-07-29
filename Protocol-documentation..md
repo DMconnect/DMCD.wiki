@@ -8,9 +8,31 @@ The maximum permissible size of data transmitted per packet is **32,768 bytes**.
 
 ## Data exchange principle.
 
+Each packet sent to the server **must** end with the line terminator **`\r\n`** (bytes **0D 0A**). This applies to all client messages: commands, chat text, and keep-alive.
+
+Example (keep-alive):
+
+```
+/\r\n
+```
+
+Example (login):
+
+```
+/login username password\r\n
+```
+
+Example (chat message):
+
+```
+Hello, world!\r\n
+```
+
+Without `\r\n` at the end, the server may merge packets, delay processing, or misinterpret keep-alive and message data as a single payload.
+
 Each technical packet (command message) **always** begins with the character `/` (byte **2F**).
 
-The keep-alive packet is a single-byte **2F** packet. After each keep-alive, the server responds with a `*Ping*` packet (**2A 50 69 6E 67 2A** in byte form).
+The keep-alive packet is **`/\r\n`** (bytes **2F 0D 0A**). After each keep-alive, the server responds with a `*Ping!*` packet.
 
 It is recommended to send a keep-alive packet every **30** seconds.
 
